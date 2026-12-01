@@ -4,7 +4,12 @@ title: 'Research'
 
 Current projects:
 
-- Fundamental limits of electrically-actuated running robots
+- Design of efficient dynamic robots
+  - Key principles for electrically-actuated running
+  - Active power smoothing
+- Environment and task generalization for reinforcement learning
+  - Coarse, composable action primitives
+- Novel computing architectures for robotics
 
 Past projects:
 - Compositional control of running and hopping robots
